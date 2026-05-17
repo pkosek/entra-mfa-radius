@@ -1,0 +1,25 @@
+# Binaries
+mfa-radius
+mfa-radius.exe
+entra-mfa-radius
+entra-mfa-radius.exe
+
+# Config and secrets (use config.example.json as template)
+config.json
+*.pfx
+*.pem
+*.key
+
+# Logs
+*.log
+*.log.gz
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

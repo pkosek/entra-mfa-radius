@@ -1,0 +1,27 @@
+{
+  "server": {
+    "listen_addr": ":1812",
+    "shared_secret": "CHANGE-ME-use-a-random-32-char-string"
+  },
+  "ldap": {
+    "server": "127.0.0.1",
+    "port": 389,
+    "use_tls": false,
+    "base_dn": "DC=contoso,DC=com",
+    "domain": "CONTOSO",
+    "upn_suffix": "contoso.com"
+  },
+  "mfa": {
+    "tenant_id": "your-entra-tenant-id",
+    "app_id": "981f26a1-7f43-403b-a875-f8b09b8cd720",
+    "cert_path": "cert.pfx",
+    "cert_password": ""
+  },
+  "log": {
+    "path": "mfa-radius.log",
+    "max_size_mb": 10,
+    "max_backups": 5,
+    "max_age_days": 90,
+    "debug": false
+  }
+}
